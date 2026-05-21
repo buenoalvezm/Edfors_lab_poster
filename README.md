@@ -1,4 +1,4 @@
-# 🧬 Edfors Lab — Member Poster
+# 🧬 Edfors Lab Member Poster
 
 A self-updating A1 poster for the Edfors Lab.  
 Each member gets a card with a circular protein image, a progress arc, and their study period.
